@@ -1,6 +1,7 @@
 name: arcane_ui_platform
 description: Typed service requests, capability discovery, file streams and lifecycle events for shared Arcane UI applications.
 repository: https://github.com/TimeZone-LLC/arcane_ui_platform
+documentation: https://timezone-llc.github.io/arcane_ui_platform/
 version: 0.1.0-beta.1
 environment:
   sdk: ^3.13.0
