@@ -5,7 +5,7 @@ Suppose a reader needs to remember its last open chapter. The browser can use lo
 If your shared app already imports `package:arcane_ui/arcane_ui.dart`, it has access to the platform API. For a standalone Dart package that only needs the service contracts, add the platform package directly.
 
 ```sh
-dart pub add arcane_ui_platform:0.6.0
+dart pub add arcane_ui_platform:0.6.1
 ```
 
 Save this example as `bin/chapter.dart` and run `dart run bin/chapter.dart`. It prints `Maps`. The map lasts for the lifetime of this process.

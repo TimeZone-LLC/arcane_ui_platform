@@ -8,7 +8,7 @@ Create a constant `Operation<I, O>` in shared code and register it on a `Platfor
 
 Use `Operation.secureWrite` for a protected key and value, `Operation.secureRead` to retrieve it and `Operation.secureDelete` to remove just that entry. Check the result status before interpreting a null value. Hosts without protected storage return `ServiceStatus.unavailable`. Avoid falling back to ordinary preferences for private data.
 
-Version 0.6.0 targets Dart 3.13. Use the same version of every Arcane UI package across the shared app and hosts. The 0.1.0 preview ran under Wine as a cross-compiled Windows x64 build. Version 0.6.0 has not been tested on Windows or on a physical phone.
+Version 0.6.1 targets Dart 3.13. Use the same version of every Arcane UI package across the shared app and hosts. The 0.1.0 preview ran under Wine as a cross-compiled Windows x64 build. Version 0.6.1 has not been tested on Windows or on a physical phone.
 
 ## Development
 
